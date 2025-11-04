@@ -4,7 +4,7 @@ pipeline {
     stages {
         stage('pull') {
             steps {
-                git branch: 'main', url: 'https://github.com/iamtruptimane/node-js-app-CICD.git'
+                git branch: 'master', url: 'https://github.com/iamtruptimane/student-app.git'
             }
                 echo 'pull-job'
             }
