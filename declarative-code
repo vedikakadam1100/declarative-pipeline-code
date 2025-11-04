@@ -5,7 +5,6 @@ pipeline {
         stage('pull') {
             steps {
                 git branch: 'master', url: 'https://github.com/iamtruptimane/student-app.git'
-            }
                 echo 'pull-job'
             }
         }
